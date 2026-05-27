@@ -1,0 +1,28 @@
+# ~/.codex/config.toml - Example Codex CLI Configuration
+# Copy this file to ~/.codex/config.toml and customize as needed.
+
+# Default model for all commands
+model = "o4-mini"
+
+# Default sandbox level
+[sandbox]
+level = "workspace-write"
+
+# Named profiles for different use cases
+[profiles.review]
+model = "o4-mini"
+# Review profile uses read-only sandbox (default for exec)
+
+[profiles.ci]
+model = "gpt-4o"
+# CI profile for automated pipelines
+
+[profiles.fast]
+model = "gpt-4o-mini"
+# Fast profile for quick, simple tasks
+
+# MCP server configuration (optional)
+# [mcp_servers.github]
+# command = "npx"
+# args = ["-y", "@modelcontextprotocol/server-github"]
+# env = { GITHUB_PERSONAL_ACCESS_TOKEN = "ghp_..." }

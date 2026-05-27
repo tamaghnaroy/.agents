@@ -1,0 +1,9 @@
+{
+  "config": {
+    "task": "refactor the authentication module",
+    "permission": "full-auto",
+    "add_dirs": []
+  },
+  "command": "codex exec --full-auto \"refactor the authentication module\"",
+  "safety_warnings": true
+}

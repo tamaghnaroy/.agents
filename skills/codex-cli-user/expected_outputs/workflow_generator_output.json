@@ -1,0 +1,18 @@
+{
+  "workflow": "refactor",
+  "workflow_info": {
+    "name": "Code Refactoring",
+    "description": "Safely refactor code with full-auto mode",
+    "needs_write": true,
+    "prompt_template": "Refactor {target} to improve code quality. Follow existing patterns, add comments where needed, and ensure the code remains functional.",
+    "context_hint": "Reference target file paths in the prompt",
+    "tips": [
+      "Mention related test files in your prompt",
+      "Commit before running to enable easy rollback",
+      "Run tests after refactoring"
+    ]
+  },
+  "command": "codex exec --full-auto \"Refactor src/auth.js to improve code quality. Follow existing patterns, add comments where needed, and ensure the code remains functional.\"",
+  "full_auto": true,
+  "target": "src/auth.js"
+}

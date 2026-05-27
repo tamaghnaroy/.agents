@@ -1,0 +1,46 @@
+{
+  "status": "ready",
+  "summary": {
+    "total": 5,
+    "passed": 5,
+    "failed": 0
+  },
+  "checks": {
+    "node_npm": {
+      "check": "node_npm",
+      "passed": true,
+      "message": "Node.js and npm are installed",
+      "details": {
+        "node": { "installed": true, "version": "v20.11.0" },
+        "npm": { "installed": true, "version": "10.2.4" }
+      }
+    },
+    "codex_installation": {
+      "check": "codex_installation",
+      "passed": true,
+      "message": "Codex CLI installed: 0.1.2504142253",
+      "details": { "version": "0.1.2504142253" }
+    },
+    "codex_help": {
+      "check": "codex_help",
+      "passed": true,
+      "message": "Codex CLI help is accessible",
+      "details": { "help_output_length": 1024 }
+    },
+    "api_key": {
+      "check": "api_key",
+      "passed": true,
+      "message": "OPENAI_API_KEY is set (sk-proj-...xYzW)",
+      "details": { "configured": true, "key_preview": "sk-proj-...xYzW" }
+    },
+    "config": {
+      "check": "config",
+      "passed": true,
+      "message": "Config: found",
+      "details": {
+        "config.toml": { "path": "/home/user/.codex/config.toml", "exists": true },
+        "AGENTS.md (project)": { "path": "/home/user/project/AGENTS.md", "exists": true }
+      }
+    }
+  }
+}

@@ -1,0 +1,65 @@
+# .github/workflows/codex-review.yml
+# Example GitHub Actions workflow using Codex CLI for automated code review.
+# Copy to your project's .github/workflows/ directory.
+
+name: Codex Code Review
+on:
+  pull_request:
+    types: [opened, synchronize]
+
+permissions:
+  contents: read
+  pull-requests: write
+
+jobs:
+  codex-review:
+    runs-on: ubuntu-latest
+    env:
+      OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Install Codex CLI
+        run: npm install -g @openai/codex
+
+      - name: Authenticate
+        run: codex login --api-key "$OPENAI_API_KEY"
+
+      - name: Run security review
+        run: |
+          codex exec --full-auto --sandbox workspace-write \
+            -o review-security.md \
+            "Review the changed files for security vulnerabilities and fix any found"
+
+      - name: Run best practices review
+        run: |
+          codex exec -o review-practices.md \
+            "Review the changed files for code quality and best practice violations"
+
+      - name: Post review comment
+        if: always()
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const fs = require('fs');
+            let body = '## Codex Code Review\n\n';
+            if (fs.existsSync('review-security.md')) {
+              body += '### Security Review\n' + fs.readFileSync('review-security.md', 'utf8') + '\n\n';
+            }
+            if (fs.existsSync('review-practices.md')) {
+              body += '### Best Practices\n' + fs.readFileSync('review-practices.md', 'utf8');
+            }
+            await github.rest.issues.createComment({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              issue_number: context.issue.number,
+              body: body
+            });

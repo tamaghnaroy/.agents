@@ -1,0 +1,356 @@
+{
+  "version": 3,
+  "skills": {
+    "pdf": {
+      "source": "anthropics/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/anthropics/skills.git",
+      "skillPath": "skills/pdf/SKILL.md",
+      "skillFolderHash": "6369f4649de69bd6857c9bc3b058a77206009238",
+      "pluginName": "document-skills",
+      "installedAt": "2026-03-31T05:16:27.267Z",
+      "updatedAt": "2026-03-31T05:16:27.267Z"
+    },
+    "find-skills": {
+      "source": "vercel-labs/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/vercel-labs/skills.git",
+      "skillPath": "skills/find-skills/SKILL.md",
+      "skillFolderHash": "3013fdeb8a11b10b1eb795ec3ae8bfca38f7c26d",
+      "installedAt": "2026-03-31T05:16:36.962Z",
+      "updatedAt": "2026-03-31T05:16:36.962Z"
+    },
+    "firecrawl-agent": {
+      "source": "firecrawl/cli",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/firecrawl/cli.git",
+      "skillPath": "skills/firecrawl-agent/SKILL.md",
+      "skillFolderHash": "3e044fa055f40e21ca05e09236417adb22a7c2de",
+      "installedAt": "2026-03-31T05:22:04.815Z",
+      "updatedAt": "2026-03-31T05:22:04.815Z"
+    },
+    "firecrawl-browser": {
+      "source": "firecrawl/cli",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/firecrawl/cli.git",
+      "skillPath": "skills/firecrawl-browser/SKILL.md",
+      "skillFolderHash": "71e988647503d8bc00da8133d7ca5462558c586a",
+      "installedAt": "2026-03-31T05:22:04.916Z",
+      "updatedAt": "2026-03-31T05:22:04.916Z"
+    },
+    "firecrawl": {
+      "source": "firecrawl/cli",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/firecrawl/cli.git",
+      "skillPath": "skills/firecrawl-cli/SKILL.md",
+      "skillFolderHash": "c9653b0d9276d106234c78b72953187ede0e3e63",
+      "pluginName": "firecrawl",
+      "installedAt": "2026-03-31T05:22:04.979Z",
+      "updatedAt": "2026-03-31T05:22:04.979Z"
+    },
+    "firecrawl-crawl": {
+      "source": "firecrawl/cli",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/firecrawl/cli.git",
+      "skillPath": "skills/firecrawl-crawl/SKILL.md",
+      "skillFolderHash": "38776bb4cebf0d0c0609d263a83a074e21d3eddf",
+      "installedAt": "2026-03-31T05:22:05.042Z",
+      "updatedAt": "2026-03-31T05:22:05.042Z"
+    },
+    "firecrawl-download": {
+      "source": "firecrawl/cli",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/firecrawl/cli.git",
+      "skillPath": "skills/firecrawl-download/SKILL.md",
+      "skillFolderHash": "97201334b570f50b420d3f2ef394f60e1138694d",
+      "installedAt": "2026-03-31T05:22:05.107Z",
+      "updatedAt": "2026-03-31T05:22:05.107Z"
+    },
+    "firecrawl-map": {
+      "source": "firecrawl/cli",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/firecrawl/cli.git",
+      "skillPath": "skills/firecrawl-map/SKILL.md",
+      "skillFolderHash": "4165557b7602a86934e9fdd071483fdb46606f8b",
+      "installedAt": "2026-03-31T05:22:05.174Z",
+      "updatedAt": "2026-03-31T05:22:05.174Z"
+    },
+    "firecrawl-scrape": {
+      "source": "firecrawl/cli",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/firecrawl/cli.git",
+      "skillPath": "skills/firecrawl-scrape/SKILL.md",
+      "skillFolderHash": "546a4cf9b5c36fd4278f7bacf771aa3b1e97f5f6",
+      "installedAt": "2026-03-31T05:22:05.238Z",
+      "updatedAt": "2026-03-31T05:22:05.238Z"
+    },
+    "firecrawl-search": {
+      "source": "firecrawl/cli",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/firecrawl/cli.git",
+      "skillPath": "skills/firecrawl-search/SKILL.md",
+      "skillFolderHash": "7f2e5e7697caf18b66ea2e4b29417c4f7d027375",
+      "installedAt": "2026-03-31T05:22:05.309Z",
+      "updatedAt": "2026-03-31T05:22:05.309Z"
+    },
+    "playwright-cli": {
+      "source": "microsoft/playwright-cli",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/microsoft/playwright-cli.git",
+      "skillPath": "skills/playwright-cli/SKILL.md",
+      "skillFolderHash": "63e9dd1320008c8dc9b5da3ba5f41f835829de91",
+      "installedAt": "2026-03-31T05:36:55.927Z",
+      "updatedAt": "2026-03-31T05:36:55.927Z"
+    },
+    "finalize-agent-prompt": {
+      "source": "github/awesome-copilot",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/github/awesome-copilot.git",
+      "skillPath": "skills/finalize-agent-prompt/SKILL.md",
+      "skillFolderHash": "dd900f86f345f1fcfc0cb8c5d1bd02cf9a816e77",
+      "installedAt": "2026-03-31T05:48:30.163Z",
+      "updatedAt": "2026-03-31T05:48:30.163Z"
+    },
+    "create-readme": {
+      "source": "github/awesome-copilot",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/github/awesome-copilot.git",
+      "skillPath": "skills/create-readme/SKILL.md",
+      "skillFolderHash": "f65537a3461b663121fe195697979c17a8004ea5",
+      "installedAt": "2026-03-31T05:49:18.708Z",
+      "updatedAt": "2026-03-31T05:49:18.708Z"
+    },
+    "python-performance-optimization": {
+      "source": "wshobson/agents",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/wshobson/agents.git",
+      "skillPath": "plugins/python-development/skills/python-performance-optimization/SKILL.md",
+      "skillFolderHash": "f0e64087a8f9685ef5d394b03aefa1dc0accd65a",
+      "installedAt": "2026-03-31T05:55:41.583Z",
+      "updatedAt": "2026-03-31T05:55:41.583Z"
+    },
+    "python-testing-patterns": {
+      "source": "wshobson/agents",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/wshobson/agents.git",
+      "skillPath": "plugins/python-development/skills/python-testing-patterns/SKILL.md",
+      "skillFolderHash": "28ce19935b2b48708af69e47e7686936a249c08b",
+      "installedAt": "2026-03-31T05:57:05.621Z",
+      "updatedAt": "2026-03-31T05:57:05.621Z"
+    },
+    "architecture-patterns": {
+      "source": "wshobson/agents",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/wshobson/agents.git",
+      "skillPath": "plugins/backend-development/skills/architecture-patterns/SKILL.md",
+      "skillFolderHash": "5e328d2f03db1fc22e5662188c8afc41cf41b7ae",
+      "installedAt": "2026-03-31T05:57:29.469Z",
+      "updatedAt": "2026-03-31T05:57:29.469Z"
+    },
+    "async-python-patterns": {
+      "source": "wshobson/agents",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/wshobson/agents.git",
+      "skillPath": "plugins/python-development/skills/async-python-patterns/SKILL.md",
+      "skillFolderHash": "0a3bbf201d38ac29d14b38b1b3417f73bddc7c24",
+      "installedAt": "2026-03-31T06:00:29.864Z",
+      "updatedAt": "2026-03-31T06:00:29.864Z"
+    },
+    "python-resilience": {
+      "source": "wshobson/agents",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/wshobson/agents.git",
+      "skillPath": "plugins/python-development/skills/python-resilience/SKILL.md",
+      "skillFolderHash": "656b9d366a9a7676008233b13f3cd7eac0b20a16",
+      "installedAt": "2026-03-31T06:08:17.130Z",
+      "updatedAt": "2026-03-31T06:08:17.130Z"
+    },
+    "python-resource-management": {
+      "source": "wshobson/agents",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/wshobson/agents.git",
+      "skillPath": "plugins/python-development/skills/python-resource-management/SKILL.md",
+      "skillFolderHash": "ae87af5edcc71fe411e50fd62679f37e0ff08250",
+      "installedAt": "2026-03-31T06:10:14.726Z",
+      "updatedAt": "2026-03-31T06:10:14.726Z"
+    },
+    "python-background-jobs": {
+      "source": "wshobson/agents",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/wshobson/agents.git",
+      "skillPath": "plugins/python-development/skills/python-background-jobs/SKILL.md",
+      "skillFolderHash": "8ebbe1ec54ebc7982abe57ceb85e203b2b8efa08",
+      "installedAt": "2026-03-31T06:11:16.176Z",
+      "updatedAt": "2026-03-31T06:11:16.176Z"
+    },
+    "python-observability": {
+      "source": "wshobson/agents",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/wshobson/agents.git",
+      "skillPath": "plugins/python-development/skills/python-observability/SKILL.md",
+      "skillFolderHash": "b3fa492cd6bc8d2215cb209b7fcae49f9704f3c5",
+      "installedAt": "2026-03-31T06:12:38.295Z",
+      "updatedAt": "2026-03-31T06:12:38.295Z"
+    },
+    "python-configuration": {
+      "source": "wshobson/agents",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/wshobson/agents.git",
+      "skillPath": "plugins/python-development/skills/python-configuration/SKILL.md",
+      "skillFolderHash": "cbdb6fd72a93b47e677909e9a2fb07cdc16b24f8",
+      "installedAt": "2026-03-31T06:13:29.809Z",
+      "updatedAt": "2026-03-31T06:13:29.809Z"
+    },
+    "python-type-safety": {
+      "source": "wshobson/agents",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/wshobson/agents.git",
+      "skillPath": "plugins/python-development/skills/python-type-safety/SKILL.md",
+      "skillFolderHash": "c8c8954c9a3dd5007962247d137a810cd8c3fede",
+      "installedAt": "2026-03-31T06:15:36.840Z",
+      "updatedAt": "2026-03-31T06:15:36.840Z"
+    },
+    "market-news-analyst": {
+      "source": "tradermonty/claude-trading-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/tradermonty/claude-trading-skills.git",
+      "skillPath": "skills/market-news-analyst/SKILL.md",
+      "skillFolderHash": "baf01e1a8ec9805c168191960e80c3a040c94c8f",
+      "installedAt": "2026-03-31T06:21:32.434Z",
+      "updatedAt": "2026-03-31T06:21:32.434Z"
+    },
+    "market-environment-analysis": {
+      "source": "tradermonty/claude-trading-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/tradermonty/claude-trading-skills.git",
+      "skillPath": "skills/market-environment-analysis/SKILL.md",
+      "skillFolderHash": "44a2c31c6d0a5f00b04764fb11382b3478911e29",
+      "installedAt": "2026-03-31T06:58:34.533Z",
+      "updatedAt": "2026-03-31T06:58:34.533Z"
+    },
+    "fastapi-templates": {
+      "source": "wshobson/agents",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/wshobson/agents.git",
+      "skillPath": "plugins/api-scaffolding/skills/fastapi-templates/SKILL.md",
+      "skillFolderHash": "9464ad7adaf1efef1b6bf13c976c4f3fd883679b",
+      "installedAt": "2026-03-31T06:58:56.632Z",
+      "updatedAt": "2026-03-31T06:58:56.632Z"
+    },
+    "nextjs-app-router-patterns": {
+      "source": "wshobson/agents",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/wshobson/agents.git",
+      "skillPath": "plugins/frontend-mobile-development/skills/nextjs-app-router-patterns/SKILL.md",
+      "skillFolderHash": "9756cecd3eac4e42a2f09e92859b955b1166b450",
+      "installedAt": "2026-03-31T07:00:10.904Z",
+      "updatedAt": "2026-03-31T07:22:06.722Z"
+    },
+    "prompt-engineering-patterns": {
+      "source": "wshobson/agents",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/wshobson/agents.git",
+      "skillPath": "plugins/llm-application-dev/skills/prompt-engineering-patterns/SKILL.md",
+      "skillFolderHash": "283a42f8ba1e673827e37b512e1bbb43c8c27aac",
+      "installedAt": "2026-03-31T07:00:52.075Z",
+      "updatedAt": "2026-03-31T07:01:29.759Z"
+    },
+    "responsive-design": {
+      "source": "wshobson/agents",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/wshobson/agents.git",
+      "skillPath": "plugins/ui-design/skills/responsive-design/SKILL.md",
+      "skillFolderHash": "498899bd09bd4b39a9cd4b31b4d087e5a3fbac86",
+      "installedAt": "2026-03-31T07:16:01.420Z",
+      "updatedAt": "2026-03-31T07:16:01.420Z"
+    },
+    "auth-implementation-patterns": {
+      "source": "wshobson/agents",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/wshobson/agents.git",
+      "skillPath": "plugins/developer-essentials/skills/auth-implementation-patterns/SKILL.md",
+      "skillFolderHash": "e51b1385695dc2dd9f8a4aace315c2cf620ddb17",
+      "installedAt": "2026-03-31T07:18:21.949Z",
+      "updatedAt": "2026-03-31T07:18:21.949Z"
+    },
+    "web-component-design": {
+      "source": "wshobson/agents",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/wshobson/agents.git",
+      "skillPath": "plugins/ui-design/skills/web-component-design/SKILL.md",
+      "skillFolderHash": "1d8c278ce7440be307e89ed341a86315518caa47",
+      "installedAt": "2026-03-31T07:19:17.315Z",
+      "updatedAt": "2026-03-31T07:19:17.315Z"
+    },
+    "changelog-automation": {
+      "source": "wshobson/agents",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/wshobson/agents.git",
+      "skillPath": "plugins/documentation-generation/skills/changelog-automation/SKILL.md",
+      "skillFolderHash": "fbbb626511ed8f2a0667db91d0445b007e997ceb",
+      "installedAt": "2026-03-31T07:20:29.163Z",
+      "updatedAt": "2026-03-31T07:20:29.163Z"
+    },
+    "api-design-principles": {
+      "source": "wshobson/agents",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/wshobson/agents.git",
+      "skillPath": "plugins/backend-development/skills/api-design-principles/SKILL.md",
+      "skillFolderHash": "4a9f363dc7a13301fe5c6aaa2d4f185a8e230113",
+      "installedAt": "2026-03-31T07:21:29.694Z",
+      "updatedAt": "2026-03-31T07:21:29.694Z"
+    },
+    "codex-cli-specialist": {
+      "source": "borghei/claude-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/borghei/claude-skills.git",
+      "skillPath": "engineering/codex-cli-specialist/SKILL.md",
+      "skillFolderHash": "6113cc43c00293d56bac60358fda9b3d6e6d52da",
+      "installedAt": "2026-03-31T08:48:08.709Z",
+      "updatedAt": "2026-03-31T08:57:36.107Z"
+    },
+    "product-manager-toolkit": {
+      "source": "borghei/claude-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/borghei/claude-skills.git",
+      "skillPath": "product-team/product-manager-toolkit/SKILL.md",
+      "skillFolderHash": "9fda67280292c343377e1a706ffa11ab050a5f76",
+      "installedAt": "2026-03-31T08:50:19.069Z",
+      "updatedAt": "2026-03-31T08:50:19.069Z"
+    },
+    "ux-researcher-designer": {
+      "source": "borghei/claude-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/borghei/claude-skills.git",
+      "skillPath": "product-team/ux-researcher-designer/SKILL.md",
+      "skillFolderHash": "ea8b5ad6e9ae99d1750ba4d6a8204ed55f8ccfef",
+      "installedAt": "2026-03-31T08:52:33.903Z",
+      "updatedAt": "2026-03-31T08:52:33.903Z"
+    },
+    "skill-tester": {
+      "source": "borghei/claude-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/borghei/claude-skills.git",
+      "skillPath": "engineering/skill-tester/SKILL.md",
+      "skillFolderHash": "fb069ac4a41fa07df191a89d7528c89b05ac78e9",
+      "installedAt": "2026-03-31T08:52:54.231Z",
+      "updatedAt": "2026-03-31T08:52:54.231Z"
+    }
+  },
+  "dismissed": {
+    "findSkillsPrompt": true
+  },
+  "lastSelectedAgents": [
+    "amp",
+    "antigravity",
+    "cline",
+    "codex",
+    "cursor",
+    "deepagents",
+    "gemini-cli",
+    "github-copilot",
+    "kimi-cli",
+    "opencode",
+    "warp"
+  ]
+}
