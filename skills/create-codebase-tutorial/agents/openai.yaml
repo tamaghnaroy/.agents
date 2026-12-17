@@ -1,0 +1,4 @@
+interface:
+  display_name: "Create Codebase Tutorial"
+  short_description: "Build interactive paths from beginner to contributor"
+  default_prompt: "Use $create-codebase-tutorial to create an interactive beginner-to-expert learning path for this codebase."

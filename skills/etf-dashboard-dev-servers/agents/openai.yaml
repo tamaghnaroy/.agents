@@ -1,0 +1,4 @@
+interface:
+  display_name: "ETF Dashboard Dev Servers"
+  short_description: "Manage ETF dashboard dev servers"
+  default_prompt: "Use $etf-dashboard-dev-servers to start or switch the ETF dashboard frontend/backend dev servers and verify the local URLs."

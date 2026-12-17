@@ -1,0 +1,4 @@
+interface:
+  display_name: "Quant Blog Revision Loop"
+  short_description: "Source-checked iterative quant-blog revision"
+  default_prompt: "Use $quant-blog-revision-loop to revise this draft through the source-checked acceptance loop."
