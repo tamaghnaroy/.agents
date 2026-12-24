@@ -1,6 +1,13 @@
 ---
 name: technical-blog-writing
-description: "Write, structure, and edit evidence-led technical blog posts and research notes. Use for explainers, engineering analyses, quantitative research, and posts that need rigorous claims, a clear narrative, and purposeful visuals."
+description: >-
+  Write and edit practitioner-oriented engineering blog posts
+  about implementation, system design, architecture, debugging,
+  performance, tooling, and engineering trade-offs. Use when the
+  primary objective is to explain how something works, how to
+  build it, or why an engineering decision was made. Exclude
+  research-paper explanations, literature synthesis, quantitative
+  research articles, and specialist quantitative draft reviews.
 ---
 
 # Technical Blog Writing

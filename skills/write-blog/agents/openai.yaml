@@ -1,0 +1,4 @@
+interface:
+  display_name: "Write Blog"
+  short_description: "Turn papers into reviewed standard or quant articles"
+  default_prompt: "Use $write-blog to turn these sources into a research article."

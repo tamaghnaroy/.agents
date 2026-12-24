@@ -1,0 +1,490 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$defs": {
+    "rating": {
+      "type": "object",
+      "properties": {
+        "score": {
+          "type": "integer",
+          "enum": [
+            -1,
+            0,
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        "line": {
+          "type": "integer"
+        },
+        "evidence": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "score",
+        "line",
+        "evidence"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "oneOf": [
+    {
+      "type": "object",
+      "properties": {
+        "run_id": {
+          "type": "string"
+        },
+        "session": {
+          "type": "string"
+        },
+        "round": {
+          "type": "integer"
+        },
+        "sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "draft": {
+          "type": "string"
+        },
+        "source": {
+          "type": "string"
+        },
+        "audience": {
+          "type": "string"
+        },
+        "brief": {
+          "type": "string"
+        },
+        "verdict": {
+          "type": "string",
+          "enum": [
+            "PUBLISH",
+            "MINOR_REVISION",
+            "MAJOR_REVISION",
+            "BLOCKED",
+            "HUMAN_VERIFICATION_REQUIRED"
+          ]
+        },
+        "scores": {
+          "type": "object",
+          "properties": {
+            "M": {
+              "type": "number"
+            },
+            "E": {
+              "type": "number"
+            },
+            "R": {
+              "type": "number"
+            },
+            "total": {
+              "type": "number"
+            }
+          },
+          "required": [
+            "M",
+            "E",
+            "R",
+            "total"
+          ],
+          "additionalProperties": false
+        },
+        "gates": {
+          "type": "object",
+          "properties": {
+            "G1": {
+              "type": "string",
+              "enum": [
+                "PASS",
+                "FAIL",
+                "UNVERIFIED",
+                "NOT_APPLICABLE"
+              ]
+            },
+            "G2": {
+              "type": "string",
+              "enum": [
+                "PASS",
+                "FAIL",
+                "UNVERIFIED",
+                "NOT_APPLICABLE"
+              ]
+            },
+            "G3": {
+              "type": "string",
+              "enum": [
+                "PASS",
+                "FAIL",
+                "UNVERIFIED",
+                "NOT_APPLICABLE"
+              ]
+            },
+            "G4": {
+              "type": "string",
+              "enum": [
+                "PASS",
+                "FAIL",
+                "UNVERIFIED",
+                "NOT_APPLICABLE"
+              ]
+            },
+            "G5": {
+              "type": "string",
+              "enum": [
+                "PASS",
+                "FAIL",
+                "UNVERIFIED",
+                "NOT_APPLICABLE"
+              ]
+            },
+            "G6": {
+              "type": "string",
+              "enum": [
+                "PASS",
+                "FAIL",
+                "UNVERIFIED",
+                "NOT_APPLICABLE"
+              ]
+            },
+            "G7": {
+              "type": "string",
+              "enum": [
+                "PASS",
+                "FAIL",
+                "UNVERIFIED",
+                "NOT_APPLICABLE"
+              ]
+            }
+          },
+          "required": [
+            "G1",
+            "G2",
+            "G3",
+            "G4",
+            "G5",
+            "G6",
+            "G7"
+          ],
+          "additionalProperties": false
+        },
+        "ratings": {
+          "type": "object",
+          "properties": {
+            "M1": {
+              "$ref": "#/$defs/rating"
+            },
+            "M2": {
+              "$ref": "#/$defs/rating"
+            },
+            "M3": {
+              "$ref": "#/$defs/rating"
+            },
+            "M4": {
+              "$ref": "#/$defs/rating"
+            },
+            "M5": {
+              "$ref": "#/$defs/rating"
+            },
+            "E1": {
+              "$ref": "#/$defs/rating"
+            },
+            "E2": {
+              "$ref": "#/$defs/rating"
+            },
+            "E3": {
+              "$ref": "#/$defs/rating"
+            },
+            "E4": {
+              "$ref": "#/$defs/rating"
+            },
+            "E5": {
+              "$ref": "#/$defs/rating"
+            },
+            "R1": {
+              "$ref": "#/$defs/rating"
+            },
+            "R2": {
+              "$ref": "#/$defs/rating"
+            },
+            "R3": {
+              "$ref": "#/$defs/rating"
+            },
+            "R4": {
+              "$ref": "#/$defs/rating"
+            },
+            "R5": {
+              "$ref": "#/$defs/rating"
+            }
+          },
+          "required": [
+            "M1",
+            "M2",
+            "M3",
+            "M4",
+            "M5",
+            "E1",
+            "E2",
+            "E3",
+            "E4",
+            "E5",
+            "R1",
+            "R2",
+            "R3",
+            "R4",
+            "R5"
+          ],
+          "additionalProperties": false
+        },
+        "reasons": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "summary": {
+          "type": "string"
+        },
+        "preserve": {
+          "type": "object",
+          "properties": {
+            "line": {
+              "type": "integer"
+            },
+            "evidence": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "line",
+            "evidence"
+          ],
+          "additionalProperties": false
+        },
+        "findings": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "priority": {
+                "type": "string",
+                "enum": [
+                  "P0",
+                  "P1",
+                  "P2",
+                  "P3"
+                ]
+              },
+              "criterion": {
+                "type": "string",
+                "enum": [
+                  "M1",
+                  "M2",
+                  "M3",
+                  "M4",
+                  "M5",
+                  "E1",
+                  "E2",
+                  "E3",
+                  "E4",
+                  "E5",
+                  "R1",
+                  "R2",
+                  "R3",
+                  "R4",
+                  "R5"
+                ]
+              },
+              "line": {
+                "type": "integer"
+              },
+              "finding": {
+                "type": "string"
+              },
+              "impact": {
+                "type": "string"
+              },
+              "repair": {
+                "type": "string"
+              },
+              "category": {
+                "type": "string",
+                "enum": [
+                  "draft",
+                  "existing_guidance",
+                  "general_gap",
+                  "verification"
+                ]
+              }
+            },
+            "required": [
+              "priority",
+              "criterion",
+              "line",
+              "finding",
+              "impact",
+              "repair",
+              "category"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "limitations": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "run_id",
+        "session",
+        "round",
+        "sha256",
+        "draft",
+        "source",
+        "audience",
+        "verdict",
+        "scores",
+        "gates",
+        "ratings",
+        "reasons",
+        "summary",
+        "preserve",
+        "findings",
+        "limitations"
+      ],
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "run_id": {
+          "type": "string"
+        },
+        "session": {
+          "type": "string"
+        },
+        "round": {
+          "type": "integer"
+        },
+        "sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "draft": {
+          "type": "string"
+        },
+        "source": {
+          "type": "string"
+        },
+        "audience": {
+          "type": "string"
+        },
+        "brief": {
+          "type": "string"
+        },
+        "verdict": {
+          "const": "HUMAN_VERIFICATION_REQUIRED"
+        },
+        "reasons": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "findings": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "priority": {
+                "type": "string",
+                "enum": [
+                  "P0",
+                  "P1",
+                  "P2",
+                  "P3"
+                ]
+              },
+              "criterion": {
+                "type": "string",
+                "enum": [
+                  "M1",
+                  "M2",
+                  "M3",
+                  "M4",
+                  "M5",
+                  "E1",
+                  "E2",
+                  "E3",
+                  "E4",
+                  "E5",
+                  "R1",
+                  "R2",
+                  "R3",
+                  "R4",
+                  "R5"
+                ]
+              },
+              "line": {
+                "type": "integer"
+              },
+              "finding": {
+                "type": "string"
+              },
+              "impact": {
+                "type": "string"
+              },
+              "repair": {
+                "type": "string"
+              },
+              "category": {
+                "type": "string",
+                "enum": [
+                  "draft",
+                  "existing_guidance",
+                  "general_gap",
+                  "verification"
+                ]
+              }
+            },
+            "required": [
+              "priority",
+              "criterion",
+              "line",
+              "finding",
+              "impact",
+              "repair",
+              "category"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "limitations": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "run_id",
+        "session",
+        "round",
+        "sha256",
+        "draft",
+        "source",
+        "audience",
+        "verdict",
+        "reasons",
+        "findings",
+        "limitations"
+      ],
+      "additionalProperties": false
+    }
+  ]
+}

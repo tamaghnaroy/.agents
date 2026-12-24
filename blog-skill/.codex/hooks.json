@@ -1,0 +1,6 @@
+{
+  "description": "Review research articles on opt-in delivery in clean-17",
+  "hooks": {
+    "Stop": [{"hooks":[{"type":"command","command":"python -B C:/Code/blog-skill/.codex/review_hook.py","timeout":600,"statusMessage":"Checking the main narrative, source fidelity and editorial quality"}]}]
+  }
+}

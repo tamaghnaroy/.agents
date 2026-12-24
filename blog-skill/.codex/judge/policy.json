@@ -1,0 +1,66 @@
+{
+  "model": "gpt-6.3-astra",
+  "timeout_seconds": 240,
+  "max_revisions": 3,
+  "audience": "A mathematics graduate outside academic practice reading for pleasure. Comfortable with calculus, probability, proofs and notation, potentially rusty on specialist techniques. Keep the reading effort light to moderate and preserve substantial mathematical insight.",
+  "thresholds": {
+    "publish": 90,
+    "dimension_floor_percent": 80,
+    "minor": 80
+  },
+  "weights": {
+    "M1": 12,
+    "M2": 10,
+    "M3": 6,
+    "M4": 6,
+    "M5": 6,
+    "E1": 6,
+    "E2": 6,
+    "E3": 5,
+    "E4": 7,
+    "E5": 6,
+    "R1": 7,
+    "R2": 7,
+    "R3": 6,
+    "R4": 5,
+    "R5": 5
+  },
+  "criteria": {
+    "M1": "Factual and mathematical correctness",
+    "M2": "Scope, assumptions, qualifications",
+    "M3": "Central object and equivalent formulations",
+    "M4": "Proof validity and direction of interpretation",
+    "M5": "Attribution, provenance and citation support",
+    "E1": "Question and intellectual motivation",
+    "E2": "Prior work, research gap and contribution",
+    "E3": "Purpose and payoff of examples",
+    "E4": "Continuity and consequential transitions",
+    "E5": "Meaning, limitations and intellectual payoff",
+    "R1": "Audience calibration and accessibility",
+    "R2": "Pace and cumulative effort versus reward",
+    "R3": "Coherent main narrative without optional details",
+    "R4": "Tone, prose and mathematical presentation",
+    "R5": "Curiosity, enjoyment and memorable conclusion"
+  },
+  "gates": {
+    "G1": "Central claims are valid",
+    "G2": "Scope is supported",
+    "G3": "Central formulation and equivalences are sound",
+    "G4": "Contribution and provenance are materially faithful",
+    "G5": "Central deductions are valid",
+    "G6": "The intended reader can recover the question, mechanism and conclusion at the promised depth",
+    "G7": "Evidence and citations are genuine"
+  },
+  "regressions": [
+    {
+      "id": "brownian",
+      "match": "^https?://(?:www\\.)?(?:arxiv\\.org/(?:abs|pdf)/1203\\.4691(?:v[0-9]+)?(?:\\.pdf)?|doi\\.org/10\\.48550/arxiv\\.1203\\.4691)/?(?:[?#].*)?$",
+      "path": "C:/Code/blog-skill-archive/blog-writing-skills/regression-brownian.md",
+      "checks": [
+        "scope",
+        "central_object",
+        "independent_verification"
+      ]
+    }
+  ]
+}
