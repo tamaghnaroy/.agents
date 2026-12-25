@@ -335,6 +335,54 @@
       "skillFolderHash": "fb069ac4a41fa07df191a89d7528c89b05ac78e9",
       "installedAt": "2026-03-31T08:52:54.231Z",
       "updatedAt": "2026-03-31T08:52:54.231Z"
+    },
+    "archify": {
+      "source": "tt-a1i/archify",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/tt-a1i/archify.git",
+      "skillPath": "archify/SKILL.md",
+      "skillFolderHash": "8aa4cadc3cde102db4009f23f951cb4cf1e28d61",
+      "installedAt": "2026-09-08T18:21:08.997Z",
+      "updatedAt": "2026-09-08T18:21:08.997Z"
+    },
+    "goal-crafter": {
+      "source": "tt-a1i/matt-skills-with-to-goal",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/tt-a1i/matt-skills-with-to-goal.git",
+      "skillPath": "skills/engineering/goal-crafter/SKILL.md",
+      "skillFolderHash": "1274b8a98da59ba6c6d86b73b5c9be054ad9ddb3",
+      "pluginName": "matt-skills-with-to-goal",
+      "installedAt": "2026-09-08T18:29:45.883Z",
+      "updatedAt": "2026-09-08T18:29:45.883Z"
+    },
+    "to-goal": {
+      "source": "tt-a1i/matt-skills-with-to-goal",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/tt-a1i/matt-skills-with-to-goal.git",
+      "skillPath": "skills/engineering/to-goal/SKILL.md",
+      "skillFolderHash": "88a8928ea48632f9412660f6cf18ff8901df91db",
+      "pluginName": "matt-skills-with-to-goal",
+      "installedAt": "2026-09-08T18:30:24.832Z",
+      "updatedAt": "2026-09-08T18:30:24.832Z"
+    },
+    "to-spec": {
+      "source": "tt-a1i/matt-skills-with-to-goal",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/tt-a1i/matt-skills-with-to-goal.git",
+      "skillPath": "skills/engineering/to-spec/SKILL.md",
+      "skillFolderHash": "3ebdca324d3433c99cac44cc301d88c55f9d3717",
+      "pluginName": "matt-skills-with-to-goal",
+      "installedAt": "2026-09-08T18:32:21.882Z",
+      "updatedAt": "2026-09-08T18:32:21.882Z"
+    },
+    "herdr": {
+      "source": "herdrdev/herdr",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/herdrdev/herdr.git",
+      "skillPath": "skills/herdr/SKILL.md",
+      "skillFolderHash": "2be0d86d481d1bb29c62e11ef37b78d27d01b478",
+      "installedAt": "2026-10-31T09:52:47.359Z",
+      "updatedAt": "2026-10-31T09:52:47.359Z"
     }
   },
   "dismissed": {
