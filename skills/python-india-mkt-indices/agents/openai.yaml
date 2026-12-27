@@ -1,0 +1,4 @@
+interface:
+  display_name: "NSE Indices Workflows"
+  short_description: "Use and maintain NSE index data"
+  default_prompt: "Use $python-india-mkt-indices to resolve the source, freshness, and workflow for the requested NSE index task."
